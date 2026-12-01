@@ -15,6 +15,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
       - name: Verify distribution checksums
         working-directory: distribution
         run: sha256sum --check SHA256SUMS.txt
@@ -23,6 +24,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
+          if [ "$GITHUB_EVENT_NAME" = push ] && git diff --quiet HEAD^ HEAD -- distribution; then
+            echo "Website-only update; keeping existing release assets."
+            exit 0
+          fi
           version=$(jq -r .version distribution/latest.json)
           tag="v$version"
           if ! gh release view "$tag" >/dev/null 2>&1; then
