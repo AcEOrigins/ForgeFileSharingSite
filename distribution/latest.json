@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "Forge File Sharing development preview. Real integration acceptance remains pending.",
+  "pub_date": "2026-12-01T11:59:00.210096+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbXFrY1N2b2RwRkdNVzRjNUJxcjNNbUllUzgyV0hIT0t5TERrcEl1S1dhb1B5RDg1VDhGVUFjMkh5SWpvbEtQeGhPd3hOc25BUmhQYis3UzE0UFZLaHArWXU0NFc1OEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI2MDg2CWZpbGU6Rm9yZ2UgRmlsZSBTaGFyaW5nXzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMApFSzJzalpJc1RZeWhNekFVSGtsT3djYWJTUkh5SE1aUFl4bFB6V2ZQSzk3a1RWM2UzU0pQR1pvQW5jdFcyT0hKR3JTaFBHRTdJSkF2RzNOZzZpbjVCQT09Cg==",
+      "url": "https://github.com/AcEOrigins/ForgeFileSharingSite/releases/download/v0.1.0/ForgeFileSharing_0.1.0_x64-setup.exe"
+    }
+  }
+}

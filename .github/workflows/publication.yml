@@ -1,0 +1,50 @@
+name: Publish Forge preview
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: forge-publication
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify distribution checksums
+        working-directory: distribution
+        run: sha256sum --check SHA256SUMS.txt
+      - name: Publish tested preview artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          version=$(jq -r .version distribution/latest.json)
+          tag="v$version"
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --target main --draft --prerelease --title "Forge File Sharing $version — Development preview" --notes-file RELEASE_NOTES.md
+          fi
+          gh release upload "$tag" distribution/* --clobber
+          gh release edit "$tag" --draft=false --prerelease --title "Forge File Sharing $version — Development preview" --notes-file RELEASE_NOTES.md
+  pages:
+    needs: release
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - name: Deploy protected Forge website
+        id: deployment
+        uses: actions/deploy-pages@v4
