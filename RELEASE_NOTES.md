@@ -1,7 +1,9 @@
-Windows development preview for Forge File Sharing. Download the x64 setup executable, or use the MSI for managed installation. SHA256SUMS.txt and Tauri updater signatures are included.
+# Forge File Sharing 0.1.1 development preview
 
-This preview includes guided organization setup, verified GitHub device sign-in, Discord role configuration, and test-only upgrade checkout. Real multi-user GitHub/Discord and payment acceptance remain unfinished. Website Discord sign-in needs callback registration in the developer portal. No live payment is offered.
+This patch adds explicit GitHub commit upload with confirmation, pending checkout recovery/cancellation, and update controls during first-time setup. The website now includes a visual owner/member setup guide.
 
-Workbench live Safe Sync remains blocked when unsaved state is unknown; explicitly confirmed offline sync is available. Tauri updater signatures are not trusted Windows Authenticode publisher signatures, so SmartScreen warnings may appear. Use a backed-up test project.
+Real Discord website sign-in and owner-server discovery have passed. GitHub authorization, two-user collaboration and completed test payment acceptance are still pending. Billing is TEST ONLY. The owner must configure the team project before checkout.
 
-Application development source is maintained separately in a private repository. This public repository contains protected website output and distribution artifacts only.
+Workbench live Safe Sync is blocked while unsaved state is unknown; confirmed offline sync is available. Tauri updater signatures are supplied; trusted Windows Authenticode publisher signing is not configured. Use a backed-up test project.
+
+SHA256SUMS.txt covers the installer, MSI, public updater signatures and manifest. Download the x64 setup executable for normal Windows installation.
