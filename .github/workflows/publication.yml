@@ -75,7 +75,7 @@ jobs:
           gh api --method DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"
   pages:
     needs: release
-    if: always() && (needs.release.result == 'success' || needs.release.result == 'skipped')
+    if: always() && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       pages: write
