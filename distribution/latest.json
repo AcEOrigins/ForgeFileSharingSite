@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
-  "notes": "Preview patch: recover or cancel pending checkout, explicit GitHub commit upload, and update controls during setup.",
-  "pub_date": "2026-12-01T12:23:07.991800+00:00",
+  "version": "0.1.2",
+  "notes": "Signed Forge update. Updates install automatically while idle; settings and project files are preserved.",
+  "pub_date": "2026-12-02T20:46:15.786Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbXFrY1N2b2RwRkcvOXVtdjVhYTZpdm9BQkx1VThlYmZTVjlxWHVZYmF2ZGdXdTJsc2M2dVVlU041M0w4cERUZDAwbDVvRTQxVU95ZDB0UDBwWlNvVW9pRlZ5WS90ZUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI3NjIzCWZpbGU6Rm9yZ2UgRmlsZSBTaGFyaW5nXzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQpQT1hOSjVPaDlrUUxrNW9BeXFHZnlYcnNscUQ4bE5OY2EvWFNiNEdhdDJjbHZmQXZYS0FlWkFqRks4KzVaV1RxaUEyT1hxc3FGLzNGQTlJM1JnRXdBUT09Cg==",
-      "url": "https://github.com/AcEOrigins/ForgeFileSharingSite/releases/download/v0.1.1/ForgeFileSharing_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbXFrY1N2b2RwRkVpK1B1RTVyWkJSMk1DV3IwdXJGWGdOYXMrUkk5LzR4cTZHUStyMFBNQXN2cW12cXg2YkhvbDJiV04ybzh4dFhOaTBmNjJXWlFoRk0rTlA3dy9XMnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ0Mjc2CWZpbGU6Rm9yZ2UgRmlsZSBTaGFyaW5nXzAuMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMgpuYUhGQk9ja2FJKzd5eXZzMzNyYTRTanM5OERNKzVuVW01SlEyUEhVSEg2VDRIZWNKbXlkMmYxRDZXK0xMZjZjWGQ5QjdDWHlSc3plUjd3eVY4LzBEdz09Cg==",
+      "url": "https://github.com/AcEOrigins/ForgeFileSharingSite/releases/download/v0.1.2/ForgeFileSharing_0.1.2_x64-setup.exe"
     }
   }
 }
