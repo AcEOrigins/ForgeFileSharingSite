@@ -1,6 +1,6 @@
-Forge File Sharing 0.1.4
+Forge File Sharing 0.1.5
 
 Tested Windows installers with Ed25519 updater signatures.
-Source commit: b0b2bf3f57667a0b31e96110f8623f25f4fa820c
+Source commit: ee2c236f7d885e72f7b4439ef0286d8a44a18202
 
 Windows publisher Authenticode signing is separate from updater signatures.
