@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "notes": "Signed Forge update. Updates install automatically while idle; settings and project files are preserved.",
-  "pub_date": "2026-12-03T17:55:29.465Z",
+  "pub_date": "2026-12-03T18:24:26.178Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbXFrY1N2b2RwRko3N091NFBsZTdhVGlwOFJxdEp2R0N0UjdKQWQrZGhUS29vQ2diVjRGcTlxVnU2WmtDQjkza3RLUjl0VkJRaWhwdnFxc0t4UUd1TXB1alg1b2lBRmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIwNTI2CWZpbGU6Rm9yZ2UgRmlsZSBTaGFyaW5nXzAuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQo0dXhzZW11eHFrSi9sNlZ6MmhKSlQxaVczQVQ4L2QrWE9YeW4vNHVBcHFLRDF5WHB6eW9raE9HemRDTStwTkR2SDlZWTFKSytYWnNLb1A0djRmNGdDQT09Cg==",
-      "url": "https://github.com/AcEOrigins/ForgeFileSharingSite/releases/download/v0.1.5/ForgeFileSharing_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbXFrY1N2b2RwRkw4ZzB1ZUxFNVltQnN2OFBza21IUC9Wb1pzL0kvNEVkcFN6RDY4NXZ6UXIrYlBtVDQrZytCQlVLdzBVVzhKb01GcERVNkpkaUdQNDFrQklRQjJHRXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIyMjYzCWZpbGU6Rm9yZ2UgRmlsZSBTaGFyaW5nXzAuMS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNgo1SWtVMzFDT3J1a3FrMFZvMFMySlRaRXhWVjVMS3Rhb2ZYYVM5VGo4bDMvdnpSOGdDbXNRQXNJTVVhc2cvV0NiYlpJNXJtakJWLzdGNm44MHRHOWZBdz09Cg==",
+      "url": "https://github.com/AcEOrigins/ForgeFileSharingSite/releases/download/v0.1.6/ForgeFileSharing_0.1.6_x64-setup.exe"
     }
   }
 }
