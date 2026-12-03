@@ -14,17 +14,51 @@ jobs:
     if: github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     permissions:
+      contents: read
+      actions: read
       pages: write
       id-token: write
+    env:
+      PAGES_ARTIFACT_NAME: forge-pages-${{ github.run_id }}-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
+      - name: Check Pages artifact handling
+        run: node --test release-tools/pages-artifact.test.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
-        with: {path: site}
+        id: upload
+        with:
+          path: site
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
+      - name: Wait for this upload to become discoverable
+        uses: actions/github-script@v8
+        env:
+          PAGES_ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        with:
+          script: |
+            const expectedName = process.env.PAGES_ARTIFACT_NAME;
+            const expectedId = Number(process.env.PAGES_ARTIFACT_ID);
+            for (let attempt = 0; attempt < 12; attempt++) {
+              const {data} = await github.rest.actions.listWorkflowRunArtifacts({
+                owner: context.repo.owner, repo: context.repo.repo,
+                run_id: context.runId, name: expectedName, per_page: 100
+              });
+              const matches = data.artifacts.filter(a => a.name === expectedName && !a.expired);
+              if (matches.length === 1 && matches[0].id === expectedId) return;
+              if (matches.length > 1) {
+                core.setFailed('Multiple artifacts matched this deployment attempt.');
+                return;
+              }
+              core.info(`Waiting for this attempt's Pages artifact (${attempt + 1}/12).`);
+              await new Promise(resolve => setTimeout(resolve, 5000));
+            }
+            core.setFailed('The uploaded Pages artifact did not become discoverable in time.');
       - name: Deploy website and verified update feed
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
